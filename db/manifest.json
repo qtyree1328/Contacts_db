@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "algorithm": "AES-256-GCM",
+  "kdf": "PBKDF2-SHA256",
+  "kdf_iterations": 250000,
+  "salt_b64": "1kv82vsISKAnw25N6M8oGA==",
+  "nonce_b64": "tC31fOVU+Z5zoh2C",
+  "plaintext_size": 230174720,
+  "ciphertext_size": 230174736,
+  "chunk_size": 47185920,
+  "n_chunks": 5,
+  "chunks": [
+    {
+      "file": "chunk_000.bin",
+      "size": 47185920
+    },
+    {
+      "file": "chunk_001.bin",
+      "size": 47185920
+    },
+    {
+      "file": "chunk_002.bin",
+      "size": 47185920
+    },
+    {
+      "file": "chunk_003.bin",
+      "size": 47185920
+    },
+    {
+      "file": "chunk_004.bin",
+      "size": 41431056
+    }
+  ]
+}
